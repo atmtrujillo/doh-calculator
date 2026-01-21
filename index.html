@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D'oh Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display">
+                <div class="previous-operand" data-previous-operand></div>
+                <div class="current-operand" data-current-operand>0</div>
+            </div>
+            <div class="buttons">
+                <button class="btn btn-clear" data-all-clear><span class="btn-text">AC</span></button>
+                <button class="btn btn-delete" data-delete><span class="btn-text">DEL</span></button>
+                <button class="btn btn-operator" data-operation><span class="btn-text">÷</span></button>
+                <button class="btn btn-operator" data-operation><span class="btn-text">×</span></button>
+                
+                <button class="btn btn-number" data-number><span class="btn-text">7</span></button>
+                <button class="btn btn-number" data-number><span class="btn-text">8</span></button>
+                <button class="btn btn-number" data-number><span class="btn-text">9</span></button>
+                <button class="btn btn-operator" data-operation><span class="btn-text">-</span></button>
+                
+                <button class="btn btn-number" data-number><span class="btn-text">4</span></button>
+                <button class="btn btn-number" data-number><span class="btn-text">5</span></button>
+                <button class="btn btn-number" data-number><span class="btn-text">6</span></button>
+                <button class="btn btn-operator" data-operation><span class="btn-text">+</span></button>
+                
+                <button class="btn btn-number" data-number><span class="btn-text">1</span></button>
+                <button class="btn btn-number" data-number><span class="btn-text">2</span></button>
+                <button class="btn btn-number" data-number><span class="btn-text">3</span></button>
+                <button class="btn btn-equals" data-equals rowspan="2"><span class="btn-text">=</span></button>
+                
+                <button class="btn btn-number btn-zero" data-number><span class="btn-text">0</span></button>
+                <button class="btn btn-number" data-number><span class="btn-text">.</span></button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
